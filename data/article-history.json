@@ -1,55 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-11-30",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
-      "source": "Our World in Data",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Human speech follows the same patterns as birdsong — new research",
-      "url": "https://theconversation.com/human-speech-follows-the-same-patterns-as-birdsong-new-research-295030",
-      "source": "The Conversation",
-      "topic": "Language & Self"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Why AI cannot ‘think’ like humans do",
-      "url": "https://theconversation.com/why-ai-cannot-think-like-humans-do-293188",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Key Factors Shaping the Global Future of Religions",
-      "url": "https://www.pewresearch.org/religion/2026/11/18/key-factors-shaping-the-global-future-of-religions/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "The Dating Attitudes of Single Black Adults",
-      "url": "https://www.pewresearch.org/race-and-ethnicity/2026/11/12/the-dating-attitudes-of-single-black-adults/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "No matter how you ask, more Americans are negative than positive about AI",
-      "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
-      "source": "Our World in Data",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Shunning people who ‘look homeless’ is an aesthetic injustice",
-      "url": "https://psyche.co/ideas/shunning-people-who-look-homeless-is-an-aesthetic-injustice",
-      "source": "Psyche",
-      "topic": "Public Life"
-    },
-    {
       "date": "2026-12-01",
       "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
       "url": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
@@ -328,14 +279,58 @@
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "source": "MIT Technology Review",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Why AI cannot ‘think’ like humans do",
+      "url": "https://theconversation.com/why-ai-cannot-think-like-humans-do-293188",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "The most iconic sports film of all time taught us winning isn’t everything: 50 years of Rocky",
+      "url": "https://theconversation.com/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-50-years-of-rocky-276876",
+      "source": "The Conversation",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "The Future of World Religions: Population Growth Projections, 2020-2070",
+      "url": "https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Around half of people will experience a mental health issue in their lifetime",
+      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+      "source": "Our World in Data",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "AI leaders say they want transparency — here’s one metric they could start with",
+      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+      "source": "Our World in Data",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Key Factors Shaping the Global Future of Religions",
+      "url": "https://www.pewresearch.org/religion/2026/11/18/key-factors-shaping-the-global-future-of-religions/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Is mental illness universal?",
+      "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
+      "source": "Aeon",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-11-30",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
-    },
     {
       "date": "2026-12-01",
       "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
@@ -360,6 +355,11 @@
       "date": "2026-12-06",
       "title": "Where Americans Get News Relates to How They Engage in Public Life",
       "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Why AI cannot ‘think’ like humans do",
+      "url": "https://theconversation.com/why-ai-cannot-think-like-humans-do-293188"
     }
   ]
 }
