@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-01",
-      "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
-      "url": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "What Spain’s political shift means for Vox and Europe’s far-right axis",
-      "url": "https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Community and connection online",
-      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/internet-science-and-tech-newsletter-november-2-2026/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "How to appreciate the night sky",
-      "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "The wind and the song: the treachery of AI",
-      "url": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
-      "source": "Aeon",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "How much development aid is spent on climate change?",
-      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
-      "source": "Our World in Data",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "My friend, my witness",
-      "url": "https://psyche.co/turning-points/what-does-motherhood-look-like-without-my-best-friend",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
       "date": "2026-12-03",
       "title": "How Americans feel about the midterms",
       "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
@@ -328,14 +272,65 @@
       "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
       "source": "Aeon",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "How much development aid is spent on climate change?",
+      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
+      "source": "Our World in Data",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+      "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "What Spain’s political shift means for Vox and Europe’s far-right axis",
+      "url": "https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
+      "source": "The Conversation",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Community and connection online",
+      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/internet-science-and-tech-newsletter-november-2-2026/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "How to appreciate the night sky",
+      "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+      "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "No matter how you ask, more Americans are negative than positive about AI",
+      "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
+      "source": "Our World in Data",
+      "topic": "Technology & Society"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-01",
-      "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
-      "url": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289"
-    },
     {
       "date": "2026-12-03",
       "title": "How Americans feel about the midterms",
@@ -360,6 +355,11 @@
       "date": "2026-12-07",
       "title": "Why AI cannot ‘think’ like humans do",
       "url": "https://theconversation.com/why-ai-cannot-think-like-humans-do-293188"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "How much development aid is spent on climate change?",
+      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change"
     }
   ]
 }
