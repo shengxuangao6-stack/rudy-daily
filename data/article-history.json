@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-03",
-      "title": "How Americans feel about the midterms",
-      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "The International Olympic Committee wants mental health screening in elite sports. Here’s why",
-      "url": "https://theconversation.com/the-international-olympic-committee-wants-mental-health-screening-in-elite-sports-heres-why-291981",
-      "source": "The Conversation",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "The cultural rules that define us take shape in our homes",
-      "url": "https://psyche.co/ideas/the-cultural-rules-that-define-us-take-shape-in-our-homes",
-      "source": "Psyche",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Mother tongue language rights don’t implement themselves: Lessons from Nepal’s classrooms",
-      "url": "https://theconversation.com/mother-tongue-language-rights-dont-implement-themselves-lessons-from-nepals-classrooms-292724",
-      "source": "The Conversation",
-      "topic": "Language & Self"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "When do people experience mental health conditions for the first time?",
-      "url": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
-      "source": "Our World in Data",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "What was coding?",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "source": "Aeon",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Technology Review",
-      "topic": "Public Life"
-    },
-    {
       "date": "2026-12-04",
       "title": "The Binance hack exploited familiar weaknesses – all organisations should learn from it",
       "url": "https://theconversation.com/the-binance-hack-exploited-familiar-weaknesses-all-organisations-should-learn-from-it-295627",
@@ -384,14 +328,65 @@
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Technology Review",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "How Americans feel about the midterms",
+      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Mother tongue language rights don’t implement themselves: Lessons from Nepal’s classrooms",
+      "url": "https://theconversation.com/mother-tongue-language-rights-dont-implement-themselves-lessons-from-nepals-classrooms-292724",
+      "source": "The Conversation",
+      "topic": "Language & Self"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "What was coding?",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "source": "Aeon",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "When do people experience mental health conditions for the first time?",
+      "url": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
+      "source": "Our World in Data",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Karl Ove Knausgård: writing for myself",
+      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+      "source": "Psyche",
+      "topic": "Language & Self"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+      "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "source": "MIT Technology Review",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "How to find your way through a cancer diagnosis",
+      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-03",
-      "title": "How Americans feel about the midterms",
-      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
-    },
     {
       "date": "2026-12-04",
       "title": "The Binance hack exploited familiar weaknesses – all organisations should learn from it",
@@ -421,6 +416,11 @@
       "date": "2026-12-09",
       "title": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
       "url": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "How Americans feel about the midterms",
+      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
     }
   ]
 }
