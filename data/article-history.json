@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-10",
-      "title": "How Americans feel about the midterms",
-      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Mother tongue language rights don’t implement themselves: Lessons from Nepal’s classrooms",
-      "url": "https://theconversation.com/mother-tongue-language-rights-dont-implement-themselves-lessons-from-nepals-classrooms-292724",
-      "source": "The Conversation",
-      "topic": "Language & Self"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "What was coding?",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "source": "Aeon",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "When do people experience mental health conditions for the first time?",
-      "url": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
-      "source": "Our World in Data",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Karl Ove Knausgård: writing for myself",
-      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
-      "source": "Psyche",
-      "topic": "Language & Self"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-      "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "source": "MIT Technology Review",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "How to find your way through a cancer diagnosis",
-      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
       "date": "2026-12-11",
       "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
       "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
@@ -370,14 +314,65 @@
       "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
       "source": "Psyche",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "How Americans feel about the midterms",
+      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "When do people experience mental health conditions for the first time?",
+      "url": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
+      "source": "Our World in Data",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+      "url": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
+      "source": "The Conversation",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Karl Ove Knausgård: writing for myself",
+      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+      "source": "Psyche",
+      "topic": "Language & Self"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "What was coding?",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "source": "Aeon",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
+      "url": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "How to find your way through a cancer diagnosis",
+      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-10",
-      "title": "How Americans feel about the midterms",
-      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
-    },
     {
       "date": "2026-12-11",
       "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
@@ -407,6 +402,11 @@
       "date": "2026-12-16",
       "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
       "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "How Americans feel about the midterms",
+      "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
     }
   ]
 }
