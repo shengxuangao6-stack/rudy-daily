@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-11",
-      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
-      "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Why the murder of JonBenét Ramsey still fascinates us, 30 years on",
-      "url": "https://theconversation.com/why-the-murder-of-jonbenet-ramsey-still-fascinates-us-30-years-on-298007",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Technology Review",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "What an ancient Chinese parable tells us about caring well",
-      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Women, work and caregiving",
-      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-november-2026-newsletter/",
-      "source": "Pew Research Center",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "What impact will climate change have on malaria?",
-      "url": "https://ourworldindata.org/what-impact-will-climate-change-have-on-malaria",
-      "source": "Our World in Data",
-      "topic": "Public Life"
-    },
-    {
       "date": "2026-12-12",
       "title": "Can AI Stand In for Human Survey-Takers?",
       "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/",
@@ -370,14 +314,58 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "source": "MIT Technology Review",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+      "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+      "url": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639",
+      "source": "The Conversation",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Stay-at-home moms and dads in America",
+      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Which U.S. Religious Groups Tend to Have the Most Children?",
+      "url": "https://www.pewresearch.org/newsletter/religion-weekly/weekly-religion-update-dec-16-2026/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-11",
-      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474"
-    },
     {
       "date": "2026-12-12",
       "title": "Can AI Stand In for Human Survey-Takers?",
@@ -407,6 +395,11 @@
       "date": "2026-12-17",
       "title": "How Americans feel about the midterms",
       "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     }
   ]
 }
