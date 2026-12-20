@@ -1,55 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-13",
-      "title": "Where Americans Get News Relates to How They Engage in Public Life",
-      "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Can the International Criminal Court survive Trump’s attacks – and hold world leaders to account?",
-      "url": "https://theconversation.com/can-the-international-criminal-court-survive-trumps-attacks-and-hold-world-leaders-to-account-297530",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "In praise of online gossip",
-      "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
-      "url": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "What exile was like for the first people called ‘refugees’",
-      "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
-      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
       "date": "2026-12-14",
       "title": "Around half of people will experience a mental health issue in their lifetime",
       "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
@@ -363,14 +314,58 @@
       "url": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
       "source": "Our World in Data",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Can AI Stand In for Human Survey-Takers?",
+      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "How I helped Anthony Joshua build the stamina to go 12 rounds with Tyson Fury",
+      "url": "https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324",
+      "source": "The Conversation",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Can the International Criminal Court survive Trump’s attacks – and hold world leaders to account?",
+      "url": "https://theconversation.com/can-the-international-criminal-court-survive-trumps-attacks-and-hold-world-leaders-to-account-297530",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+      "source": "Pew Research Center",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "The mystery of ‘Green Arabia’",
+      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "source": "Aeon",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "What an ancient Chinese parable tells us about caring well",
+      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-13",
-      "title": "Where Americans Get News Relates to How They Engage in Public Life",
-      "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/"
-    },
     {
       "date": "2026-12-14",
       "title": "Around half of people will experience a mental health issue in their lifetime",
@@ -400,6 +395,11 @@
       "date": "2026-12-19",
       "title": "Americans’ views of AI turned more negative in 2026",
       "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Can AI Stand In for Human Survey-Takers?",
+      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/"
     }
   ]
 }
