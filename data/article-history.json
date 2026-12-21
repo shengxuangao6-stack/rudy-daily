@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-14",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
-      "source": "Our World in Data",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
-      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "The most iconic sports film of all time taught us winning isn’t everything: 50 years of Rocky",
-      "url": "https://theconversation.com/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-50-years-of-rocky-276876",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "What are Americans’ favorite foreign cuisines?",
-      "url": "https://www.pewresearch.org/newsletter/global/global-december-2026-newsletter/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Should women be kings?",
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "source": "Aeon",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Fairuz in the morning and Umm Kulthum at night",
-      "url": "https://psyche.co/turning-points/my-grandparents-music-drove-me-mad-now-it-carries-me-home",
-      "source": "Psyche",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "AI leaders say they want transparency — here’s one metric they could start with",
-      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-      "source": "Our World in Data",
-      "topic": "Technology & Society"
-    },
-    {
       "date": "2026-12-16",
       "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
       "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
@@ -363,14 +307,58 @@
       "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
       "source": "Psyche",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Around half of people will experience a mental health issue in their lifetime",
+      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+      "source": "Our World in Data",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Where Americans Get News Relates to How They Engage in Public Life",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "The most iconic sports film of all time taught us winning isn’t everything: 50 years of Rocky",
+      "url": "https://theconversation.com/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-50-years-of-rocky-276876",
+      "source": "The Conversation",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+      "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "What are Americans’ favorite foreign cuisines?",
+      "url": "https://www.pewresearch.org/newsletter/global/global-december-2026-newsletter/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "How the ‘surreal’ was drained of its radical potential",
+      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "AI leaders say they want transparency — here’s one metric they could start with",
+      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+      "source": "Our World in Data",
+      "topic": "Technology & Society"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-14",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
-    },
     {
       "date": "2026-12-16",
       "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
@@ -400,6 +388,11 @@
       "date": "2026-12-20",
       "title": "Can AI Stand In for Human Survey-Takers?",
       "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Around half of people will experience a mental health issue in their lifetime",
+      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
     }
   ]
 }
