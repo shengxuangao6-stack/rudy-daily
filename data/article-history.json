@@ -1,104 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-16",
-      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-      "url": "https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "source": "Psyche",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "No matter how you ask, more Americans are negative than positive about AI",
-      "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
-      "source": "Our World in Data",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "How much development aid is spent on climate change?",
-      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
-      "source": "Our World in Data",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
-      "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
-      "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
-      "source": "Pew Research Center",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
-      "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Many Black Adults Say Close Relationships Influence Their Views About Being a Black Man or Woman",
-      "url": "https://www.pewresearch.org/short-reads/2026/11/12/many-black-adults-say-close-relationships-influence-their-views-about-being-a-black-man-or-woman/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
-      "url": "https://theconversation.com/canadas-trusted-partner-reset-with-india-risks-sidelining-security-and-democratic-values-298847",
-      "source": "The Conversation",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "What is your civic personality?",
-      "url": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-9-2026/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Why catharsis isn’t the answer to anger",
-      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
       "date": "2026-12-17",
       "title": "How Americans feel about the midterms",
       "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
@@ -405,19 +307,65 @@
       "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
       "source": "MIT Technology Review",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Mapping our dynamic minds",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "source": "Aeon",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Your daydreams are stranger than you think",
+      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "source": "Psyche",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "There is a transformative power in learning how to pause",
+      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+      "source": "Psyche",
+      "topic": "Language & Self"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+      "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "How much development aid is spent on climate change?",
+      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
+      "source": "Our World in Data",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+      "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+      "source": "Pew Research Center",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+      "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-16",
-      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
-      "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928"
-    },
     {
       "date": "2026-12-17",
       "title": "How Americans feel about the midterms",
@@ -447,6 +395,11 @@
       "date": "2026-12-22",
       "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
       "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140"
     }
   ]
 }
