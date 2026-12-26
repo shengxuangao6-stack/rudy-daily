@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-19",
-      "title": "Americans’ views of AI turned more negative in 2026",
-      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
-      "url": "https://theconversation.com/afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Ten of the best books of 2026 – according to experts",
-      "url": "https://theconversation.com/ten-of-the-best-books-of-2026-according-to-experts-297414",
-      "source": "The Conversation",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Women, work and caregiving",
-      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-november-2026-newsletter/",
-      "source": "Pew Research Center",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Technology Review",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Why people aren’t always on board with longevity research",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "source": "MIT Technology Review",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "The ride of his life",
-      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
-      "source": "Psyche",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Egg production kills more animals than beef, pork, and lamb combined",
-      "url": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
-      "source": "Our World in Data",
-      "topic": "Technology & Society"
-    },
-    {
       "date": "2026-12-20",
       "title": "Can AI Stand In for Human Survey-Takers?",
       "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/",
@@ -370,14 +314,65 @@
       "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
       "source": "Aeon",
       "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Americans’ views of AI turned more negative in 2026",
+      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Women, work and caregiving",
+      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-november-2026-newsletter/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
+      "url": "https://theconversation.com/afd-takes-power-in-saxony-anhalt-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+      "url": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639",
+      "source": "The Conversation",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "The ride of his life",
+      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+      "source": "Psyche",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "No matter how you ask, more Americans are negative than positive about AI",
+      "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
+      "source": "Our World in Data",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Top of the Charts: our most popular work in 2026",
+      "url": "https://ourworldindata.org/top-of-the-charts-2026",
+      "source": "Our World in Data",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "How to find your way through a cancer diagnosis",
+      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-19",
-      "title": "Americans’ views of AI turned more negative in 2026",
-      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/"
-    },
     {
       "date": "2026-12-20",
       "title": "Can AI Stand In for Human Survey-Takers?",
@@ -407,6 +402,11 @@
       "date": "2026-12-25",
       "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
       "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Americans’ views of AI turned more negative in 2026",
+      "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/"
     }
   ]
 }
