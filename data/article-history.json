@@ -1,55 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-20",
-      "title": "Can AI Stand In for Human Survey-Takers?",
-      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "How I helped Anthony Joshua build the stamina to go 12 rounds with Tyson Fury",
-      "url": "https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Can the International Criminal Court survive Trump’s attacks – and hold world leaders to account?",
-      "url": "https://theconversation.com/can-the-international-criminal-court-survive-trumps-attacks-and-hold-world-leaders-to-account-297530",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
-      "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "The mystery of ‘Green Arabia’",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "source": "Aeon",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "What an ancient Chinese parable tells us about caring well",
-      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
       "date": "2026-12-21",
       "title": "Around half of people will experience a mental health issue in their lifetime",
       "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
@@ -370,14 +321,58 @@
       "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
       "source": "Psyche",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Can AI Stand In for Human Survey-Takers?",
+      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+      "url": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Ten of the best books of 2026 – according to experts",
+      "url": "https://theconversation.com/ten-of-the-best-books-of-2026-according-to-experts-297414",
+      "source": "The Conversation",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "The mystery of ‘Green Arabia’",
+      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "source": "Aeon",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "What an ancient Chinese parable tells us about caring well",
+      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-20",
-      "title": "Can AI Stand In for Human Survey-Takers?",
-      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/"
-    },
     {
       "date": "2026-12-21",
       "title": "Around half of people will experience a mental health issue in their lifetime",
@@ -407,6 +402,11 @@
       "date": "2026-12-26",
       "title": "Americans’ views of AI turned more negative in 2026",
       "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Can AI Stand In for Human Survey-Takers?",
+      "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/"
     }
   ]
 }
