@@ -1,55 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-21",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
-      "source": "Our World in Data",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Where Americans Get News Relates to How They Engage in Public Life",
-      "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "The most iconic sports film of all time taught us winning isn’t everything: 50 years of Rocky",
-      "url": "https://theconversation.com/the-most-iconic-sports-film-of-all-time-taught-us-winning-isnt-everything-50-years-of-rocky-276876",
-      "source": "The Conversation",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
-      "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "What are Americans’ favorite foreign cuisines?",
-      "url": "https://www.pewresearch.org/newsletter/global/global-december-2026-newsletter/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "How the ‘surreal’ was drained of its radical potential",
-      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "AI leaders say they want transparency — here’s one metric they could start with",
-      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-      "source": "Our World in Data",
-      "topic": "Technology & Society"
-    },
-    {
       "date": "2026-12-22",
       "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
       "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
@@ -370,14 +321,51 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Around half of people will experience a mental health issue in their lifetime",
+      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+      "source": "Our World in Data",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+      "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+      "url": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "AI leaders say they want transparency — here’s one metric they could start with",
+      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+      "source": "Our World in Data",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Which U.S. Religious Groups Tend to Have the Most Children?",
+      "url": "https://www.pewresearch.org/newsletter/religion-weekly/weekly-religion-update-dec-16-2026/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+      "source": "Pew Research Center",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-21",
-      "title": "Around half of people will experience a mental health issue in their lifetime",
-      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
-    },
     {
       "date": "2026-12-22",
       "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
@@ -407,6 +395,11 @@
       "date": "2026-12-27",
       "title": "Can AI Stand In for Human Survey-Takers?",
       "url": "https://www.pewresearch.org/newsletter/methods-and-innovation/methods-innovation-newsletter-nov-2026/"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Around half of people will experience a mental health issue in their lifetime",
+      "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
     }
   ]
 }
