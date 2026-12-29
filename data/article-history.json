@@ -1,55 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-22",
-      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
-      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
-      "url": "https://theconversation.com/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-of-a-rare-virus-297582",
-      "source": "The Conversation",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "The hominin in the mirror",
-      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "source": "Aeon",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "What We Learned About AI in 2026",
-      "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
-      "source": "Pew Research Center",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "How Americans Celebrate and Feel About the Holidays",
-      "url": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-3-2026/",
-      "source": "Pew Research Center",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Should women be kings?",
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "source": "Aeon",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "The six worst technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
       "date": "2026-12-23",
       "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
       "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
@@ -363,14 +314,58 @@
       "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
       "source": "Pew Research Center",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+      "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "How to become dirtbag rich",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "The hominin in the mirror",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "source": "Aeon",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "What We Learned About AI in 2026",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "What are Americans’ favorite foreign cuisines?",
+      "url": "https://www.pewresearch.org/newsletter/global/global-december-2026-newsletter/",
+      "source": "Pew Research Center",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Are bedtime sounds actually helpful for getting to sleep?",
+      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-22",
-      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
-      "url": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471"
-    },
     {
       "date": "2026-12-23",
       "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
@@ -400,6 +395,11 @@
       "date": "2026-12-28",
       "title": "Around half of people will experience a mental health issue in their lifetime",
       "url": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+      "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
     }
   ]
 }
