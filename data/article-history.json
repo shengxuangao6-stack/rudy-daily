@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-23",
-      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Mapping our dynamic minds",
-      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-      "source": "Aeon",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "source": "Psyche",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "There is a transformative power in learning how to pause",
-      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
-      "source": "Psyche",
-      "topic": "Language & Self"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
-      "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "How much development aid is spent on climate change?",
-      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
-      "source": "Our World in Data",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
-      "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
-      "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
-      "source": "Pew Research Center",
-      "topic": "Culture & Daily Life"
-    },
-    {
       "date": "2026-12-24",
       "title": "How Americans feel about the midterms",
       "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/",
@@ -363,14 +307,65 @@
       "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
       "source": "Psyche",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+      "source": "The Conversation",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+      "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Mapping our dynamic minds",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "source": "Aeon",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+      "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "There is a transformative power in learning how to pause",
+      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+      "source": "Psyche",
+      "topic": "Language & Self"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "How much development aid is spent on climate change?",
+      "url": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
+      "source": "Our World in Data",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+      "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+      "source": "Pew Research Center",
+      "topic": "Mind & Relationships"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-23",
-      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140"
-    },
     {
       "date": "2026-12-24",
       "title": "How Americans feel about the midterms",
@@ -400,6 +395,11 @@
       "date": "2026-12-29",
       "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
       "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140"
     }
   ]
 }
