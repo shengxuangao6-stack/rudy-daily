@@ -1,62 +1,6 @@
 {
   "recentArticles": [
     {
-      "date": "2026-12-25",
-      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
-      "source": "The Conversation",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
-      "url": "https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015",
-      "source": "The Conversation",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
-      "source": "Psyche",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Stay-at-home moms and dads in America",
-      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/",
-      "source": "Pew Research Center",
-      "topic": "Culture & Daily Life"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
-      "topic": "Technology & Society"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "What does it take to see the world with a skater’s eye?",
-      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
-      "source": "Psyche",
-      "topic": "Public Life"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Younger and LGBTQ Adults in the U.S. Stand Out for Finding Friendship Online",
-      "url": "https://www.pewresearch.org/short-reads/2026/11/17/younger-and-lgbtq-adults-in-the-us-stand-out-for-finding-friendship-online/",
-      "source": "Pew Research Center",
-      "topic": "Mind & Relationships"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "What is a non-foolish risk?",
-      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
-      "source": "Aeon",
-      "topic": "Culture & Daily Life"
-    },
-    {
       "date": "2026-12-26",
       "title": "Americans’ views of AI turned more negative in 2026",
       "url": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
@@ -363,14 +307,65 @@
       "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
       "source": "Psyche",
       "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+      "source": "The Conversation",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+      "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+      "source": "The Conversation",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Stay-at-home moms and dads in America",
+      "url": "https://www.pewresearch.org/newsletter/social-and-demographic-trends/sdt-december-2026-newsletter/",
+      "source": "Pew Research Center",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "topic": "Public Life"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "source": "Psyche",
+      "topic": "Mind & Relationships"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "What is a non-foolish risk?",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "source": "Aeon",
+      "topic": "Culture & Daily Life"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "source": "Pew Research Center",
+      "topic": "Technology & Society"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "What does it take to see the world with a skater’s eye?",
+      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+      "source": "Psyche",
+      "topic": "Public Life"
     }
   ],
   "recentFrontPages": [
-    {
-      "date": "2026-12-25",
-      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474"
-    },
     {
       "date": "2026-12-26",
       "title": "Americans’ views of AI turned more negative in 2026",
@@ -400,6 +395,11 @@
       "date": "2026-12-31",
       "title": "How Americans feel about the midterms",
       "url": "https://www.pewresearch.org/newsletter/politics/politics-11-24-2026/"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+      "url": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474"
     }
   ]
 }
